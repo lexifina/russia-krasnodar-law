@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:31:28Z",
+ "generated": "2026-12-02T06:15:28Z",
  "latest": {
   "pravo-krasnodar|russia/krasnodar/acts": {
    "attempt": 1,
@@ -12,26 +12,32 @@
     "sampled": 2
    },
    "census": {
-    "checked": 2505,
+    "checked": 2506,
     "current": 2505,
     "gone": 0,
     "held": 2505,
     "newest_in_repo": "2026-11-13",
-    "pending": 0,
+    "pending": 1,
     "repo": 2505,
-    "source_in_scope": 2505
+    "source_in_scope": 2506
    },
-   "check_id": "ru-pravo-krasnodar-20261201T053918Z",
-   "commits": null,
+   "check_id": "ru-pravo-krasnodar-20261202T053659Z",
+   "commits": {
+    "count": 2,
+    "from": "711cc8c267095519017ce62dc24488991c29a6be",
+    "to": "92cbd8706cae33f05081b22c7551e1d7f261ce13"
+   },
    "corpus": "russia/krasnodar/acts",
    "error": null,
-   "finished": "2026-12-01T05:40:31Z",
+   "finished": "2026-12-02T05:38:07Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region23: 2505 law-type documents listed (every page read); 2505 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region23: 2506 law-type documents listed (every page read); 2505 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "2300202612010004"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +45,28 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "2300202612010004"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "2505 law-type documents in block region23; newest published 2026-11-13",
+   "snapshot": "2506 law-type documents in block region23; newest published 2026-12-01",
    "source": "pravo-krasnodar",
-   "started": "2026-12-01T05:39:18Z",
+   "started": "2026-12-02T05:36:59Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261202-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +75,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 270,
+    "versions_checked": 271,
     "versions_differ": 0
    }
   }
