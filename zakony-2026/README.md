@@ -1,6 +1,6 @@
 # Krasnodar Krai: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 15 versions, from 2026-02-17 (latest in force: 2026-11-13) · <http://publication.pravo.gov.ru/documents/block/region23>
+Законы 2026 · 16 versions, from 2026-02-17 (latest in force: 2026-12-01) · <http://publication.pravo.gov.ru/documents/block/region23>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -143,3 +143,4 @@
 | Закон № 5600-КЗ | [5600-kz.md](5600-kz.md) | 1 | 2026-11-13 |
 | Закон № 5601-КЗ | [5601-kz.md](5601-kz.md) | 1 | 2026-11-13 |
 | Закон № 5602-КЗ | [5602-kz.md](5602-kz.md) | 1 | 2026-11-13 |
+| Закон № 5603-КЗ | [5603-kz.md](5603-kz.md) | 1 | 2026-12-01 |
