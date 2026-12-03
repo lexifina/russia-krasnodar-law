@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:15:28Z",
+ "generated": "2026-12-03T06:15:07Z",
  "latest": {
   "pravo-krasnodar|russia/krasnodar/acts": {
    "attempt": 1,
@@ -13,31 +13,25 @@
    },
    "census": {
     "checked": 2506,
-    "current": 2505,
+    "current": 2506,
     "gone": 0,
-    "held": 2505,
-    "newest_in_repo": "2026-11-13",
-    "pending": 1,
-    "repo": 2505,
+    "held": 2506,
+    "newest_in_repo": "2026-12-01",
+    "pending": 0,
+    "repo": 2506,
     "source_in_scope": 2506
    },
-   "check_id": "ru-pravo-krasnodar-20261202T053659Z",
-   "commits": {
-    "count": 2,
-    "from": "711cc8c267095519017ce62dc24488991c29a6be",
-    "to": "92cbd8706cae33f05081b22c7551e1d7f261ce13"
-   },
+   "check_id": "ru-pravo-krasnodar-20261203T053422Z",
+   "commits": null,
    "corpus": "russia/krasnodar/acts",
    "error": null,
-   "finished": "2026-12-02T05:38:07Z",
+   "finished": "2026-12-03T05:35:25Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region23: 2506 law-type documents listed (every page read); 2505 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region23: 2506 law-type documents listed (every page read); 2506 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "2300202612010004"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -45,28 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "2300202612010004"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "2506 law-type documents in block region23; newest published 2026-12-01",
    "source": "pravo-krasnodar",
-   "started": "2026-12-02T05:36:59Z",
+   "started": "2026-12-03T05:34:22Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261202-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
