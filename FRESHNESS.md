@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Krasnodar Krai: Official Internet Portal of Legal Information (region23) · `russia/krasnodar/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-08 05:41 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-09 15:31 UTC**.
 - Acts held here: 2 506; current at the source: 2 506; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
