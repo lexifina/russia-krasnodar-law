@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:08:31Z",
+ "generated": "2026-12-12T15:08:16Z",
  "latest": {
   "pravo-krasnodar|russia/krasnodar/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-krasnodar-20261211T150458Z",
+   "check_id": "ru-pravo-krasnodar-20261212T150450Z",
    "commits": null,
    "corpus": "russia/krasnodar/acts",
    "error": "RuntimeError: russia-krasnodar-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:05:00Z",
+   "finished": "2026-12-12T15:04:52Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-krasnodar",
-   "started": "2026-12-11T15:04:58Z",
+   "started": "2026-12-12T15:04:50Z",
    "unexplained": 0,
    "verify": null
   }

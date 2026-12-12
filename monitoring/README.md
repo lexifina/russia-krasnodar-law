@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Krasnodar Krai only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-11 15:05 UTC, Krasnodar Krai: Official Internet Portal of Legal Information (region23): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-12 15:04 UTC, Krasnodar Krai: Official Internet Portal of Legal Information (region23): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-12 15:04](checks/2026-12.md#ru-pravo-krasnodar-20261212t150450z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 14:04](checks/2026-12.md#ru-pravo-krasnodar-20261212t140450z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 13:04](checks/2026-12.md#ru-pravo-krasnodar-20261212t130454z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 12:04](checks/2026-12.md#ru-pravo-krasnodar-20261212t120453z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 11:04](checks/2026-12.md#ru-pravo-krasnodar-20261212t110454z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 10:04](checks/2026-12.md#ru-pravo-krasnodar-20261212t100455z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 09:04](checks/2026-12.md#ru-pravo-krasnodar-20261212t090452z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 08:04](checks/2026-12.md#ru-pravo-krasnodar-20261212t080456z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 05:13](checks/2026-12.md#ru-pravo-krasnodar-20261212t051308z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-11 15:04](checks/2026-12.md#ru-pravo-krasnodar-20261211t150458z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-11 14:04](checks/2026-12.md#ru-pravo-krasnodar-20261211t140458z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-11 13:05](checks/2026-12.md#ru-pravo-krasnodar-20261211t130519z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
