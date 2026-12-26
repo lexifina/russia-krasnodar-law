@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Krasnodar Krai only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:05 UTC, Krasnodar Krai: Official Internet Portal of Legal Information (region23): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:10 UTC, Krasnodar Krai: Official Internet Portal of Legal Information (region23): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:10](checks/2026-12.md#ru-pravo-krasnodar-20261226t211005z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:05](checks/2026-12.md#ru-pravo-krasnodar-20261223t080528z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:11](checks/2026-12.md#ru-pravo-krasnodar-20261223t051116z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:05](checks/2026-12.md#ru-pravo-krasnodar-20261222t150519z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:05](checks/2026-12.md#ru-pravo-krasnodar-20261222t140519z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:05](checks/2026-12.md#ru-pravo-krasnodar-20261222t130504z) | pravo-krasnodar | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:33](checks/2026-11.md#ru-pravo-krasnodar-20261129t053337z) | pravo-krasnodar | 16 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:39](checks/2026-11.md#ru-pravo-krasnodar-20261128t053953z) | pravo-krasnodar | 16 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:31](checks/2026-11.md#ru-pravo-krasnodar-20261127t053100z) | pravo-krasnodar | 16 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 05:36](checks/2026-11.md#ru-pravo-krasnodar-20261126t053625z) | pravo-krasnodar | 16 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 06:09](checks/2026-11.md#ru-pravo-krasnodar-20261125t060914z) | pravo-krasnodar | 16 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 14:04](checks/2026-11.md#ru-pravo-krasnodar-20261124t140419z) | pravo-krasnodar | 16 | 21 | 0 | 0 | 0 (0) | changes found | [4](https://github.com/lexifina/russia-krasnodar-law/compare/21da342284eb...d146bedbdd45) |
 
 ## Check it yourself
 
